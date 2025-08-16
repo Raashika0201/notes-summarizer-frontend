@@ -1,0 +1,5 @@
+node_modules/.bin/ansi-html.ps1
+.env
+node_modules/
+node_modules
+node_modules/.bin/sucrase.ps1
