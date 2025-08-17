@@ -2,6 +2,10 @@
 
 A modern web application that uses AI to generate structured summaries from meeting transcripts and notes. Users can upload text files, provide custom instructions, edit the generated summaries, and share them via email.
 
+## 🌐 Live Demo
+
+Try the application live: [https://notes-summarizer-xi.vercel.app/](https://notes-summarizer-xi.vercel.app/)
+
 ## Features
 
 - **File Upload**: Drag and drop or select text files (.txt) to upload meeting transcripts
